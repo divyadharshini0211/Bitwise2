@@ -1,0 +1,34 @@
+package Day2;
+
+public class Bitwise2 {
+	public static void main(String[]args) {
+	int num7=27;
+	int num8=32;
+	System.out.println(num7&num8);
+	System.out.println(num7|num8);
+	System.out.println(num7^num8);
+	int num1=60;
+	int num2=17;
+	System.out.println(num1&num2);
+	System.out.println(num1|num2);
+	System.out.println(num1^num2);
+	int num3=15;
+	int num4=47;
+	System.out.println(num3&num4);
+	System.out.println(num3|num4);
+	System.out.println(num3^num4);
+	int num5=8;
+	int num6=2;
+	System.out.println(num5&num6);
+	System.out.println(num5|num6);
+	System.out.println(num5^num6);
+	int num9=19;
+	int num10=36;
+	System.out.println(num9&num10);
+	System.out.println(num9|num10);
+	System.out.println(num9^num10);
+	
+	} 
+	
+
+}
